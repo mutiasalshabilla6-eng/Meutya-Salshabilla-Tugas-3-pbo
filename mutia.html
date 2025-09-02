@@ -1,0 +1,163 @@
+<!DOCTYPE html> <!-- Mendefinisikan tipe dokumen HTML5 -->
+<html lang="id"> <!-- Elemen utama halaman, dengan bahasa Indonesia -->
+ 
+<head>
+  <meta charset="UTF-8"> <!-- Set karakter encoding ke UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsif untuk perangkat mobile -->
+  <title>Rumah Sakit</title> <!-- Judul tab browser -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet"> <!-- Import font Poppins -->
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script> <!-- Library ikon Feather -->
+
+  <link rel="stylesheet" href="dia 1.css"> <!--Link ke file CSS eksternal-->
+  <style>
+    gatau {
+  max-width: 600px;
+  margin: 30px auto;
+  background: #fdf7fb;
+  border-left: 6px solid #ff69b4;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  color: #333;
+}
+
+#gatau h2 {
+  margin-top: 0;
+  color: #4a63e7;
+  font-size: 20px;
+  border-bottom: 2px solid #ffd6e8;
+  padding-bottom: 10px;
+}
+
+#gatau p {
+  margin: 8px 0;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ==================== Navbar ==================== -->
+  <nav class="navbar"> <!-- Navbar utama -->
+    <a href="#" class="navbar-logo">Rumah Sakit</a> <!-- Logo atau nama merek -->
+
+    <div class="navbar-nav"> <!-- Navigasi halaman -->
+      <a href="Home.html">Home</a> <!-- Link ke halaman Home -->
+      <a href="Tentang Kami.html">Tentang Kami</a> <!-- Link ke halaman Tentang Kami -->
+      <a class="tombol" href="Layanan.html">Layanan</a> <!-- Link ke halaman Layanan -->
+      <a href="Kontak.html">Kontak</a> <!-- Link ke halaman Kontak -->
+      <a href="Raisya.html">Biodata</a> <!-- Link ke halaman Biodata -->
+    </div>
+  </nav>
+
+  <!-- ==================== Formulir ==================== -->
+    <div class="Formulir"> <!-- Container formulir -->
+    <h1 style="text-transform: uppercase; text-align:center;">
+      Formulir Pendaftaran Pasien <!-- Judul utama formulir -->
+    </h1>
+
+    <!-- Form input -->
+     <form id="FormSaya">
+      <!-- <label>Nama Kamu:</label> -->
+      <script>
+        var nama = prompt("Apa yang Mau Kamu Minta ?", "Nama Lengkap :");
+        document.write("<p><b>"+ nama +"</b></p>");
+    </script>
+      <input type="text" id="saya" required>
+
+      <script>
+        var tanggal_lahir = prompt ("Apa yang Mau Kamu Minta ?", "Tanggal Lahir :");
+        document.write("<p><b>"+ tanggal_lahir +"</b></p>");
+    </script>
+     <input type="text" id="aku" required>
+
+     <script>
+        var Alamat = prompt ("Apa yang Mau Kamu Minta ?", "Alamat :");
+        document.write("<p><b>"+ Alamat +"</b></p>");
+    </script>
+     <input type="text" id="Kamu" required>
+
+     <script>
+        var Jenis_Kelamin = prompt("Apa yang Mau Kamu Minta ?", "Jenis Kelamin :");
+        document.write("<p><b>"+ Jenis_Kelamin +"</b></p>");
+     </script>
+     <input type="text" id="kami" required>
+
+     <script>
+        var kontak_darurat = prompt("Apa yang Mau Kamu Minta ?", "Kontak Darurat :");
+        document.write("<p><b>"+ kontak_darurat +"</b></p>");
+    </script>
+     <input type="number" id="hai" required>
+
+     <script>
+        var golongan_darah= prompt("Apa yang Mau Kamu Minta ?", "Golongan Darah :");
+        document.write("<p><b>"+ golongan_darah +"</b></p>");
+    </script>
+     <input type="text" id="sayang" required>
+
+     <script>
+        var no_identitas= prompt("Apa yang Mau Kamu Minta ?", "No.Identitas:");
+        document.write("<p><b>"+ no_identitas +"</b></p>");
+    </script>
+     <input type="number" id="semua" required>
+
+<script>
+        var diagnosa = prompt("Apa yang Mau Kamu Minta ?", "Diagnosa :");
+        document.write("<p><b>"+ diagnosa +"</b></p>");
+    </script>
+     <input type="text" id="duh" required>
+
+      <button type="submit">Kirim</button>
+     </form>
+     <!-- Form dengan ID 'formPasien' -->
+
+  </div>
+
+  <!-- ==================== Hasil Output ==================== -->
+  <div id="gatau" style="display:none;"></div> <!-- Container untuk menampilkan hasil input -->
+
+  <!-- ==================== Script JavaScript ==================== -->
+  <script>
+    const form = document.getElementById("FormSaya");
+    const hasil = document.getElementById("gatau"); 
+
+    form.addEventListener("submit", function(event) {
+      dahtau.preventDefault(); // Mencegah halaman reload saat form disubmit
+
+      // Ambil nilai dari semua input
+      const nama = document.getElementById("saya").value;
+      const tangga_lahir = document.getElementById("aku").value;
+      const alamat = document.getElementById("kamu").value;
+      const Jenis_Kelamin = document.getElementById("kami").value;
+      const kontak_darurat = document.getElementById("hai").value;
+      const golongan_darah = document.getElementById("sayang").value;
+      const no_identitas = document.getElementById("semua").value;
+      const Diagnosa= document.getElementById("duh").value;
+  
+
+
+      // Tampilkan data dalam elemen hasil
+      hasil.style.display = "block"; // Tampilkan elemen yang awalnya disembunyikan
+      hasil.innerHTML = `
+        <h2>DATA PRIBADI</h2>
+        <p><b>Nama Lengkap: </b> ${nama}</p>
+        <p><b>Tanggal Dihidupkan: </b> ${tanggal_lahir} tahun</p>
+        <p><b>Tempat Hidup: </b> ${alamat}tahun</p>
+        <p><b>Cewe/cowo: </b> ${Jenis_Kelamin}</p>
+        <p><b>Kontak: </b> ${kontak_darurat}</p>
+        p><b>Golongan Darah: </b> ${golongan_darah}tahun</p>
+        <p><b>No Identitas: </b> ${no_identitas}</p>
+        <p><b>Diagnosa: </b> ${diagnosa}</p>
+
+      `;
+    });
+  </script>
+</body>
+</html>
